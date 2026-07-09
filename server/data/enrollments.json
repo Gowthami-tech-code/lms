@@ -1,0 +1,38 @@
+[
+  {
+    "id": "r4cpprokj",
+    "courseId": "hc3pkvrd4",
+    "studentId": "n746vc5de",
+    "createdAt": "2026-07-08T04:43:52.008Z"
+  },
+  {
+    "id": "flzm1kn3e",
+    "courseId": "hc3pkvrd4",
+    "studentId": "u37a8u6yq",
+    "createdAt": "2026-07-08T04:43:52.008Z"
+  },
+  {
+    "id": "pv52w71lf",
+    "courseId": "h0fwj3wug",
+    "studentId": "n746vc5de",
+    "createdAt": "2026-07-08T04:43:52.008Z"
+  },
+  {
+    "id": "f38c73vrj",
+    "courseId": "h0fwj3wug",
+    "studentId": "u37a8u6yq",
+    "createdAt": "2026-07-08T04:43:52.009Z"
+  },
+  {
+    "id": "5k4oxkfy7",
+    "courseId": "h0fwj3wug",
+    "studentId": "yckqn4poy",
+    "createdAt": "2026-07-08T04:43:52.009Z"
+  },
+  {
+    "id": "9s6ig5ju7",
+    "courseId": "hc3pkvrd4",
+    "studentId": "yckqn4poy",
+    "createdAt": "2026-07-08T08:13:13.808Z"
+  }
+]

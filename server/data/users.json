@@ -1,0 +1,90 @@
+[
+  {
+    "id": "bv0oyzdq0",
+    "email": "admin@lms.com",
+    "passwordHash": "$2b$10$7BgDal9fh4carUmX46Z4iOVJdpC85SCkJIJPzWMVJ6KxzbqNQhmaC",
+    "name": "Administrator",
+    "role": "admin",
+    "avatarUrl": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&q=80&w=120",
+    "createdAt": "2026-07-08T04:43:52.001Z",
+    "updatedAt": "2026-07-08T04:43:52.001Z"
+  },
+  {
+    "id": "dqcijkoki",
+    "email": "faculty@lms.com",
+    "passwordHash": "$2b$10$QmNglo8ZoiA4ELYPrgjED.Hbq6x2KtpdQj.Bfh3jmzctCJxNpgE9.",
+    "name": "Dr. Sarah Jenkins",
+    "role": "faculty",
+    "department": "Computer Science",
+    "avatarUrl": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&q=80&w=120",
+    "createdAt": "2026-07-08T04:43:52.002Z",
+    "updatedAt": "2026-07-08T04:43:52.002Z"
+  },
+  {
+    "id": "1q85sxhqs",
+    "email": "faculty2@lms.com",
+    "passwordHash": "$2b$10$QmNglo8ZoiA4ELYPrgjED.Hbq6x2KtpdQj.Bfh3jmzctCJxNpgE9.",
+    "name": "Prof. Alan Turing",
+    "role": "faculty",
+    "department": "Information Technology",
+    "avatarUrl": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=120",
+    "createdAt": "2026-07-08T04:43:52.002Z",
+    "updatedAt": "2026-07-08T04:43:52.002Z"
+  },
+  {
+    "id": "n746vc5de",
+    "email": "student@lms.com",
+    "passwordHash": "$2b$10$D9xdynJuiHbfS..hsnaSTOcBrLv.ldi4zy9FD0jaK7/IOY8mvuNpC",
+    "name": "John Doe",
+    "role": "student",
+    "department": "Computer Science",
+    "rollNumber": "CS-2026-001",
+    "academicYear": "2025-2026",
+    "semester": "Semester 1",
+    "avatarUrl": "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&fit=crop&q=80&w=120",
+    "createdAt": "2026-07-08T04:43:52.003Z",
+    "updatedAt": "2026-07-08T04:43:52.003Z"
+  },
+  {
+    "id": "u37a8u6yq",
+    "email": "student2@lms.com",
+    "passwordHash": "$2b$10$D9xdynJuiHbfS..hsnaSTOcBrLv.ldi4zy9FD0jaK7/IOY8mvuNpC",
+    "name": "Jane Smith",
+    "role": "student",
+    "department": "Computer Science",
+    "rollNumber": "CS-2026-002",
+    "academicYear": "2025-2026",
+    "semester": "Semester 1",
+    "avatarUrl": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&q=80&w=120",
+    "createdAt": "2026-07-08T04:43:52.003Z",
+    "updatedAt": "2026-07-08T04:43:52.003Z"
+  },
+  {
+    "id": "yckqn4poy",
+    "email": "student3@lms.com",
+    "passwordHash": "$2b$10$D9xdynJuiHbfS..hsnaSTOcBrLv.ldi4zy9FD0jaK7/IOY8mvuNpC",
+    "name": "Robert Chen",
+    "role": "student",
+    "department": "Information Technology",
+    "rollNumber": "IT-2026-005",
+    "academicYear": "2025-2026",
+    "semester": "Semester 1",
+    "avatarUrl": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&q=80&w=120",
+    "createdAt": "2026-07-08T04:43:52.003Z",
+    "updatedAt": "2026-07-08T04:43:52.003Z"
+  },
+  {
+    "id": "hgsitbe72",
+    "email": "gowthami@lms.in",
+    "passwordHash": "$2b$10$BNfJ5iPMmc34CTwaLSQ6OedmlomaONkJPs7iQEyr/SBGUBqyDs3um",
+    "name": "gowthami",
+    "role": "faculty",
+    "department": "Computer Science & Engineering",
+    "avatarUrl": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&q=80&w=120",
+    "createdAt": "2026-07-08T08:10:13.952Z",
+    "updatedAt": "2026-07-08T09:24:34.033Z",
+    "academicYear": "",
+    "rollNumber": "",
+    "semester": ""
+  }
+]

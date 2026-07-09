@@ -1,0 +1,31 @@
+[
+  {
+    "id": "llrv6fwwt",
+    "title": "Welcome to the 2025-2026 Academic Term",
+    "content": "All class timetables have been updated. Make sure to double check assigned room schedules. NPTEL mandatory registers must submit by end of month.",
+    "senderId": "bv0oyzdq0",
+    "senderName": "Administrator",
+    "senderRole": "admin",
+    "createdAt": "2026-07-04T04:43:52.025Z"
+  },
+  {
+    "id": "ixtmlh24p",
+    "title": "First Midterm Project Assignment Scheduled",
+    "content": "Ensure your Node Express services are fully configured. Review standard error code states prior to submission.",
+    "courseId": "hc3pkvrd4",
+    "senderId": "dqcijkoki",
+    "senderName": "Dr. Sarah Jenkins",
+    "senderRole": "faculty",
+    "createdAt": "2026-07-07T04:43:52.026Z"
+  },
+  {
+    "id": "v6mj1wybc",
+    "title": "silent please",
+    "content": "silent please",
+    "courseId": "",
+    "senderId": "bv0oyzdq0",
+    "senderName": "Administrator",
+    "senderRole": "admin",
+    "createdAt": "2026-07-08T08:33:59.208Z"
+  }
+]

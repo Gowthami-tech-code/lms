@@ -1,0 +1,25 @@
+[
+  {
+    "id": "4w45kjicg",
+    "studentId": "n746vc5de",
+    "courseName": "Deep Learning with PyTorch",
+    "courseLink": "https://nptel.ac.in/courses/dl_pytorch",
+    "enrollmentDate": "2026-01-10",
+    "completionPercentage": 80,
+    "assignmentScore": 88,
+    "examStatus": "registered",
+    "isVerified": false
+  },
+  {
+    "id": "u9s88io5k",
+    "studentId": "u37a8u6yq",
+    "courseName": "Database Design Fundamentals (NPTEL Certificate Course)",
+    "courseLink": "https://nptel.ac.in/courses/db_design",
+    "enrollmentDate": "2025-11-05",
+    "completionPercentage": 100,
+    "assignmentScore": 92,
+    "examStatus": "passed",
+    "certificateUrl": "https://images.unsplash.com/photo-1546410531-bb4caa6b424d?auto=format&fit=crop&q=80&w=600",
+    "isVerified": true
+  }
+]

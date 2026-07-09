@@ -1,0 +1,83 @@
+[
+  {
+    "id": "kzgr6yg11",
+    "userId": "n746vc5de",
+    "title": "New Grade Released",
+    "message": "Dr. Sarah Jenkins has graded your Portfolio Page. Score: 95/100.",
+    "type": "assignment",
+    "isRead": false,
+    "createdAt": "2026-07-07T04:43:52.026Z"
+  },
+  {
+    "id": "n5nepok3q",
+    "userId": "n746vc5de",
+    "title": "Assignment Deadline Scheduled",
+    "message": "HTML5 Semantic Web Site is due in 5 days.",
+    "type": "assignment",
+    "isRead": false,
+    "createdAt": "2026-07-08T04:43:52.027Z"
+  },
+  {
+    "id": "rcj1b7jds",
+    "userId": "yckqn4poy",
+    "title": "New Course Enrollment",
+    "message": "You have been enrolled in Full Stack Web Development (CSE-301).",
+    "type": "info",
+    "isRead": false,
+    "createdAt": "2026-07-08T08:13:13.811Z"
+  },
+  {
+    "id": "m9l67ehyz",
+    "userId": "n746vc5de",
+    "title": "New Announcement: silent please",
+    "message": "silent please",
+    "type": "announcement",
+    "isRead": false,
+    "createdAt": "2026-07-08T08:33:59.210Z"
+  },
+  {
+    "id": "y3gh5cqgp",
+    "userId": "u37a8u6yq",
+    "title": "New Announcement: silent please",
+    "message": "silent please",
+    "type": "announcement",
+    "isRead": false,
+    "createdAt": "2026-07-08T08:33:59.211Z"
+  },
+  {
+    "id": "yhn0nqkhh",
+    "userId": "yckqn4poy",
+    "title": "New Announcement: silent please",
+    "message": "silent please",
+    "type": "announcement",
+    "isRead": false,
+    "createdAt": "2026-07-08T08:33:59.212Z"
+  },
+  {
+    "id": "zowwpxn0g",
+    "userId": "n746vc5de",
+    "title": "New Quiz Scheduled",
+    "message": "A new MCQ assessment: \"ghtf\" has been scheduled. Timer: 15 mins.",
+    "type": "quiz",
+    "isRead": false,
+    "createdAt": "2026-07-08T09:14:46.837Z"
+  },
+  {
+    "id": "hqeu01kgz",
+    "userId": "u37a8u6yq",
+    "title": "New Quiz Scheduled",
+    "message": "A new MCQ assessment: \"ghtf\" has been scheduled. Timer: 15 mins.",
+    "type": "quiz",
+    "isRead": false,
+    "createdAt": "2026-07-08T09:14:46.840Z"
+  },
+  {
+    "id": "pj9yz4gkx",
+    "userId": "yckqn4poy",
+    "title": "New Quiz Scheduled",
+    "message": "A new MCQ assessment: \"ghtf\" has been scheduled. Timer: 15 mins.",
+    "type": "quiz",
+    "isRead": false,
+    "createdAt": "2026-07-08T09:14:46.843Z"
+  }
+]

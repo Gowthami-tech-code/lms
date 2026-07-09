@@ -1,0 +1,24 @@
+[
+  {
+    "id": "hc3pkvrd4",
+    "name": "Full Stack Web Development",
+    "code": "CSE-301",
+    "description": "Learn HTML5, CSS3, ES6 JavaScript, React, Node.js, and API design.",
+    "departmentId": "dwp34vi7x",
+    "semesterId": "hhkh3errj",
+    "academicYearId": "nay9c5lz3",
+    "facultyId": "dqcijkoki",
+    "createdAt": "2026-07-08T04:43:52.007Z"
+  },
+  {
+    "id": "h0fwj3wug",
+    "name": "Database Management Systems",
+    "code": "CSE-302",
+    "description": "Relational database model, SQL programming, database indexing, and query optimization.",
+    "departmentId": "dwp34vi7x",
+    "semesterId": "hhkh3errj",
+    "academicYearId": "nay9c5lz3",
+    "facultyId": "1q85sxhqs",
+    "createdAt": "2026-07-08T04:43:52.007Z"
+  }
+]

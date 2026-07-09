@@ -1,0 +1,41 @@
+[
+  {
+    "id": "6sn4ujun0",
+    "studentId": "n746vc5de",
+    "courseId": "hc3pkvrd4",
+    "completedModules": [
+      "u0zlmqyva",
+      "6dy7arlqz"
+    ],
+    "learningHours": 14.5,
+    "videoWatchProgress": {
+      "u0zlmqyva": 100,
+      "6dy7arlqz": 50
+    },
+    "pdfDownloads": [
+      "semantic_html_note"
+    ]
+  },
+  {
+    "id": "mwhq937qj",
+    "studentId": "u37a8u6yq",
+    "courseId": "hc3pkvrd4",
+    "completedModules": [
+      "u0zlmqyva"
+    ],
+    "learningHours": 8,
+    "videoWatchProgress": {
+      "u0zlmqyva": 100
+    },
+    "pdfDownloads": []
+  },
+  {
+    "id": "ha396gzr1",
+    "studentId": "yckqn4poy",
+    "courseId": "hc3pkvrd4",
+    "completedModules": [],
+    "learningHours": 0,
+    "videoWatchProgress": {},
+    "pdfDownloads": []
+  }
+]

@@ -1,0 +1,40 @@
+[
+  {
+    "id": "f1bjsncl6",
+    "moduleId": "u0zlmqyva",
+    "title": "Semantic HTML Reference Note",
+    "type": "pdf",
+    "url": "https://www.w3.org/standards/webdesign/htmlhtml5",
+    "size": "1.2 MB"
+  },
+  {
+    "id": "snvij1ulm",
+    "moduleId": "u0zlmqyva",
+    "title": "Video Lecture - HTML Elements structure",
+    "type": "video",
+    "url": "https://www.w3schools.com/html/html_media.asp"
+  },
+  {
+    "id": "alzbc2rz4",
+    "moduleId": "6dy7arlqz",
+    "title": "Vibrant Flexbox Visual Guide",
+    "type": "ppt",
+    "url": "https://css-tricks.com/snippets/css/a-guide-to-flexbox/",
+    "size": "3.1 MB"
+  },
+  {
+    "id": "q6v8280x4",
+    "moduleId": "6dy7arlqz",
+    "title": "Tailwind CSS Quick Cheat Sheet",
+    "type": "link",
+    "url": "https://tailwindcss.com"
+  },
+  {
+    "id": "lapy0meex",
+    "moduleId": "f0c8y0opz",
+    "title": "ES6 Modern JS Syntax Notes",
+    "type": "pdf",
+    "url": "https://javascript.info/",
+    "size": "1.8 MB"
+  }
+]

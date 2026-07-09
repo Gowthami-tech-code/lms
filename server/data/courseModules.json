@@ -1,0 +1,30 @@
+[
+  {
+    "id": "u0zlmqyva",
+    "courseId": "hc3pkvrd4",
+    "title": "Module 1: Introduction to HTML5",
+    "order": 1,
+    "description": "Understanding semantic structure, head metadata, inputs and document layouts."
+  },
+  {
+    "id": "6dy7arlqz",
+    "courseId": "hc3pkvrd4",
+    "title": "Module 2: Advanced CSS Layouts",
+    "order": 3,
+    "description": "Mastering CSS Grid, Flexbox, responsive layouts, media queries, and Tailwind utility concepts."
+  },
+  {
+    "id": "f0c8y0opz",
+    "courseId": "hc3pkvrd4",
+    "title": "Module 3: JavaScript Programming Core",
+    "order": 2,
+    "description": "Exploring ES6 syntax, Async/Await promises, array helper functions, and event listening."
+  },
+  {
+    "id": "nrk8l3xvz",
+    "courseId": "hc3pkvrd4",
+    "title": "Module 4: React Application Architecture",
+    "order": 4,
+    "description": "Components life cycle, single state hooks, custom side effect handlers, and dynamic routes."
+  }
+]

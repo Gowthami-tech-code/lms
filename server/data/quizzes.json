@@ -1,0 +1,94 @@
+[
+  {
+    "id": "4e9vo5h2z",
+    "courseId": "hc3pkvrd4",
+    "title": "HTML & CSS Essentials Assessment",
+    "description": "Verify your proficiency in flex layout values, semantic labels, margins, and selectors.",
+    "timerMinutes": 10,
+    "passingMarks": 3,
+    "questions": [
+      {
+        "id": "q1",
+        "questionText": "Which HTML element represents the main container content of a document?",
+        "options": [
+          "<section>",
+          "<main>",
+          "<body>",
+          "<div>"
+        ],
+        "correctAnswerIndex": 1,
+        "_id": "6a4de067255cf00192550085"
+      },
+      {
+        "id": "q2",
+        "questionText": "Which CSS display property activates Grid layout context?",
+        "options": [
+          "display: flex",
+          "display: block",
+          "display: grid",
+          "display: table"
+        ],
+        "correctAnswerIndex": 2,
+        "_id": "6a4de067255cf00192550086"
+      },
+      {
+        "id": "q3",
+        "questionText": "What is the default value of the flex-direction property?",
+        "options": [
+          "row",
+          "column",
+          "row-reverse",
+          "wrap"
+        ],
+        "correctAnswerIndex": 0,
+        "_id": "6a4de067255cf00192550087"
+      },
+      {
+        "id": "q4",
+        "questionText": "Which meta viewport configuration is ideal for mobile-responsive screens?",
+        "options": [
+          "width=device-width, initial-scale=1.0",
+          "height=device-height, initial-scale=1.0",
+          "user-scalable=no",
+          "width=320px"
+        ],
+        "correctAnswerIndex": 0,
+        "_id": "6a4de067255cf00192550088"
+      },
+      {
+        "id": "q5",
+        "questionText": "Which selector styles an HTML element with id=\"main-header\"?",
+        "options": [
+          ".main-header",
+          "#main-header",
+          "header",
+          "*main-header"
+        ],
+        "correctAnswerIndex": 1,
+        "_id": "6a4de067255cf00192550089"
+      }
+    ]
+  },
+  {
+    "id": "lajv7blhr",
+    "courseId": "hc3pkvrd4",
+    "title": "ghtf",
+    "description": "hdcftrby",
+    "timerMinutes": 15,
+    "passingMarks": 3,
+    "questions": [
+      {
+        "id": "1",
+        "questionText": "jhhhhhhh  ",
+        "options": [
+          "nhbgng",
+          "gnbbjh",
+          "gbvjhn",
+          "hgggggvnj"
+        ],
+        "correctAnswerIndex": 1,
+        "_id": "6a4e1506aa1e2df0a37628b5"
+      }
+    ]
+  }
+]

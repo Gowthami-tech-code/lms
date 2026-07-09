@@ -1,0 +1,38 @@
+[
+  {
+    "id": "ut7saa8fq",
+    "quizId": "4e9vo5h2z",
+    "studentId": "n746vc5de",
+    "score": 4,
+    "totalQuestions": 5,
+    "passed": true,
+    "answers": [
+      {
+        "questionId": "q1",
+        "selectedOptionIndex": 1,
+        "_id": "6a4de067255cf0019255008b"
+      },
+      {
+        "questionId": "q2",
+        "selectedOptionIndex": 2,
+        "_id": "6a4de067255cf0019255008c"
+      },
+      {
+        "questionId": "q3",
+        "selectedOptionIndex": 0,
+        "_id": "6a4de067255cf0019255008d"
+      },
+      {
+        "questionId": "q4",
+        "selectedOptionIndex": 1,
+        "_id": "6a4de067255cf0019255008e"
+      },
+      {
+        "questionId": "q5",
+        "selectedOptionIndex": 1,
+        "_id": "6a4de067255cf0019255008f"
+      }
+    ],
+    "completedAt": "2026-07-05T04:43:52.015Z"
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "id": "8spqd6wgf",
+    "courseId": "hc3pkvrd4",
+    "title": "Build a Fully Responsive Portfolio Page",
+    "description": "Apply Module 1 and 2 techniques to construct a clean portfolio. Use semantic HTML tags and responsive flex/grid wrappers. Submit link or zip.",
+    "dueDate": "2026-07-13",
+    "maxMarks": 100,
+    "createdAt": "2026-07-08T04:43:52.013Z"
+  },
+  {
+    "id": "q71l38888",
+    "courseId": "h0fwj3wug",
+    "title": "Design an E-Commerce Database Schema",
+    "description": "Draw an Entity-Relationship (ER) diagram modeling users, items, and billing checkouts. Write the DDL scripts to implement relationships.",
+    "dueDate": "2026-07-16",
+    "maxMarks": 100,
+    "createdAt": "2026-07-08T04:43:52.013Z"
+  }
+]

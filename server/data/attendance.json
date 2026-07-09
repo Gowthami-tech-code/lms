@@ -1,0 +1,177 @@
+[
+  {
+    "id": "j13hh7alc",
+    "courseId": "hc3pkvrd4",
+    "studentId": "n746vc5de",
+    "date": "2026-07-08",
+    "status": "present"
+  },
+  {
+    "id": "tg47popl8",
+    "courseId": "hc3pkvrd4",
+    "studentId": "u37a8u6yq",
+    "date": "2026-07-08",
+    "status": "present"
+  },
+  {
+    "id": "1aifnuapz",
+    "courseId": "h0fwj3wug",
+    "studentId": "n746vc5de",
+    "date": "2026-07-08",
+    "status": "present"
+  },
+  {
+    "id": "pdfwadb1c",
+    "courseId": "h0fwj3wug",
+    "studentId": "u37a8u6yq",
+    "date": "2026-07-08",
+    "status": "present"
+  },
+  {
+    "id": "siepton20",
+    "courseId": "h0fwj3wug",
+    "studentId": "yckqn4poy",
+    "date": "2026-07-08",
+    "status": "present"
+  },
+  {
+    "id": "oypi128bp",
+    "courseId": "hc3pkvrd4",
+    "studentId": "n746vc5de",
+    "date": "2026-07-07",
+    "status": "present"
+  },
+  {
+    "id": "u33qc8jdc",
+    "courseId": "hc3pkvrd4",
+    "studentId": "u37a8u6yq",
+    "date": "2026-07-07",
+    "status": "present"
+  },
+  {
+    "id": "g89dg4o39",
+    "courseId": "h0fwj3wug",
+    "studentId": "n746vc5de",
+    "date": "2026-07-07",
+    "status": "present"
+  },
+  {
+    "id": "ep3pd60pm",
+    "courseId": "h0fwj3wug",
+    "studentId": "u37a8u6yq",
+    "date": "2026-07-07",
+    "status": "present"
+  },
+  {
+    "id": "trv7qgm7o",
+    "courseId": "h0fwj3wug",
+    "studentId": "yckqn4poy",
+    "date": "2026-07-07",
+    "status": "absent"
+  },
+  {
+    "id": "ut4db4x1v",
+    "courseId": "hc3pkvrd4",
+    "studentId": "n746vc5de",
+    "date": "2026-07-06",
+    "status": "present"
+  },
+  {
+    "id": "xwmgtdhp9",
+    "courseId": "hc3pkvrd4",
+    "studentId": "u37a8u6yq",
+    "date": "2026-07-06",
+    "status": "present"
+  },
+  {
+    "id": "txkbpermk",
+    "courseId": "h0fwj3wug",
+    "studentId": "n746vc5de",
+    "date": "2026-07-06",
+    "status": "present"
+  },
+  {
+    "id": "3a9sirbra",
+    "courseId": "h0fwj3wug",
+    "studentId": "u37a8u6yq",
+    "date": "2026-07-06",
+    "status": "present"
+  },
+  {
+    "id": "t3zoad5ig",
+    "courseId": "h0fwj3wug",
+    "studentId": "yckqn4poy",
+    "date": "2026-07-06",
+    "status": "present"
+  },
+  {
+    "id": "sieyr7fk0",
+    "courseId": "hc3pkvrd4",
+    "studentId": "n746vc5de",
+    "date": "2026-07-05",
+    "status": "present"
+  },
+  {
+    "id": "g3jrmxhvt",
+    "courseId": "hc3pkvrd4",
+    "studentId": "u37a8u6yq",
+    "date": "2026-07-05",
+    "status": "absent"
+  },
+  {
+    "id": "42mn9d564",
+    "courseId": "h0fwj3wug",
+    "studentId": "n746vc5de",
+    "date": "2026-07-05",
+    "status": "present"
+  },
+  {
+    "id": "pahvo6kqb",
+    "courseId": "h0fwj3wug",
+    "studentId": "u37a8u6yq",
+    "date": "2026-07-05",
+    "status": "present"
+  },
+  {
+    "id": "3bz9bkpxx",
+    "courseId": "h0fwj3wug",
+    "studentId": "yckqn4poy",
+    "date": "2026-07-05",
+    "status": "present"
+  },
+  {
+    "id": "q3mob1xr6",
+    "courseId": "hc3pkvrd4",
+    "studentId": "n746vc5de",
+    "date": "2026-07-04",
+    "status": "present"
+  },
+  {
+    "id": "rodug3amv",
+    "courseId": "hc3pkvrd4",
+    "studentId": "u37a8u6yq",
+    "date": "2026-07-04",
+    "status": "present"
+  },
+  {
+    "id": "t4czrs87b",
+    "courseId": "h0fwj3wug",
+    "studentId": "n746vc5de",
+    "date": "2026-07-04",
+    "status": "present"
+  },
+  {
+    "id": "scwmu8jyn",
+    "courseId": "h0fwj3wug",
+    "studentId": "u37a8u6yq",
+    "date": "2026-07-04",
+    "status": "present"
+  },
+  {
+    "id": "rpwrtrgrf",
+    "courseId": "h0fwj3wug",
+    "studentId": "yckqn4poy",
+    "date": "2026-07-04",
+    "status": "present"
+  }
+]
